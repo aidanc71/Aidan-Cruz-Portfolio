@@ -1,0 +1,86 @@
+[
+  {
+    "id": "date-generator",
+    "title": "Date Generator",
+    "summary": "A C# program that generates dates into Excel following a specific format",
+    "details": "Generates 1,000+ weeks of specifically formatted dates directly into Excel, automating an IT company's on-call spreadsheet and eliminating hours of manual entry each year.",
+    "status": "finished",
+    "started": "2024-05-14",
+    "updated": "2025-07-02",
+    "completed": "2025-07-02",
+    "pride": 6,
+    "tags": ["csharp", "excel", "automation", "software-dev"],
+    "certs": [],
+    "courses": [],
+    "links": {
+      "live": null,
+      "github": "https://github.com/aidanc71/AutomatedDateEntry",
+      "demo": "https://youtu.be/Y3fVz0SeYLM"
+    },
+    "image": "assets/dateGeneratorPreview.png",
+    "featured": false
+  },
+  {
+    "id": "jumpy-guy",
+    "title": "Jumpy Guy",
+    "summary": "A simple computer platformer game made in Godot",
+    "details": null,
+    "status": "paused",
+    "started": "2025-12-23",
+    "updated": "2026-08-19",
+    "completed": null,
+    "pride": 7,
+    "tags": ["godot", "gdscript", "game-dev"],
+    "certs": [],
+    "courses": [],
+    "links": {
+      "live": "https://jumpyguy.netlify.app",
+      "github": "https://github.com/aidanc71/Jumpy-Guy",
+      "demo": null
+    },
+    "image": "assets/JumpyGuyPreview.png",
+    "featured": false
+  },
+  {
+    "id": "maple-nails",
+    "title": "Maple Nails",
+    "summary": "A web store for press-on nails",
+    "details": "Store with working Stripe payment processing and a Supabase database, ready for products to be added and sold. Built with AI tools such as Claude to speed development.",
+    "status": "in-progress",
+    "started": null,
+    "updated": null,
+    "completed": null,
+    "pride": null,
+    "tags": ["html", "css", "javascript", "supabase", "stripe", "ai-tools", "web-dev"],
+    "certs": [],
+    "courses": [],
+    "links": {
+      "live": "https://maplenails.netlify.app",
+      "github": "https://github.com/aidanc71/maplenails",
+      "demo": null
+    },
+    "image": "assets/MapleNailsPreview.png",
+    "featured": false
+  },
+  {
+    "id": "dot-dash",
+    "title": "Dot Dash",
+    "summary": "A creative 2-player mobile game",
+    "details": null,
+    "status": "paused",
+    "started": null,
+    "updated": null,
+    "completed": null,
+    "pride": null,
+    "tags": ["game-dev"],
+    "certs": [],
+    "courses": [],
+    "links": {
+      "live": "https://dotduel.netlify.app",
+      "github": "https://github.com/aidanc71/Dot-Dash",
+      "demo": null
+    },
+    "image": "assets/DotDashPreview.png",
+    "featured": false
+  }
+]

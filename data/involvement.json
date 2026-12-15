@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ecc-atc",
+    "education": "ecc-aas",
+    "type": "committee",
+    "name": "Academic Technology Committee",
+    "role": "Student representative",
+    "start": "2025-12",
+    "end": null,
+    "description": "I serve as a student voice on a committee that helps guide technological innovation at the college. I help ensure students' perspectives are heard in decisions about the technology that shapes their learning, drawing on my experience as a Computer Information Systems student.",
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-aigc",
+    "education": "ecc-aas",
+    "type": "committee",
+    "name": "AI Governance Committee",
+    "role": "Student representative",
+    "start": "2026-04",
+    "end": null,
+    "description": "I represent students in discussions about how artificial intelligence is guided at the college. I help ensure student perspectives are considered in the technology and policy decisions that affect their education. My input is informed by my coursework, hands-on experience with AI tools, and, most importantly, conversations with other students.",
+    "letters": [],
+    "link": null
+  }
+]

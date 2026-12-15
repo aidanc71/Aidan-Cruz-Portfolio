@@ -1,0 +1,44 @@
+[
+  {
+    "id": "mos-excel",
+    "name": "Microsoft Office Specialist: Excel Associate",
+    "provider": "Microsoft",
+    "field": "Productivity and data",
+    "description": null,
+    "status": "earned",
+    "earned": null,
+    "expires": null,
+    "links": { "credential": null, "coursework": null },
+    "courses": [],
+    "activeFor": [],
+    "badge": null
+  },
+  {
+    "id": "ecc-cns",
+    "name": "Computer Network Specialist Certificate",
+    "provider": "Elgin Community College",
+    "field": "Networking",
+    "description": null,
+    "status": "in-progress",
+    "earned": null,
+    "expires": null,
+    "links": { "credential": null, "coursework": null },
+    "courses": [],
+    "activeFor": [],
+    "badge": null
+  },
+  {
+    "id": "ecc-cuss",
+    "name": "Computer User Support Specialist Certificate",
+    "provider": "Elgin Community College",
+    "field": "IT support",
+    "description": null,
+    "status": "in-progress",
+    "earned": null,
+    "expires": null,
+    "links": { "credential": null, "coursework": null },
+    "courses": [],
+    "activeFor": [],
+    "badge": null
+  }
+]

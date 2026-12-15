@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ecc-food-service",
+    "organization": "Elgin Community College",
+    "position": "Food Service Worker",
+    "type": "job",
+    "start": "2025-09",
+    "end": null,
+    "location": "Elgin, IL",
+    "summary": "Fast-paced campus food service role handling a high volume of customer transactions.",
+    "duties": [
+      "Processes $5,000+ in transactions per week accurately, keeping purchases of food and drink moving smoothly",
+      "Builds rapport with repeat customers, resolving questions and issues on the spot",
+      "Keeps food service machines, products, and the work area clean and professional"
+    ],
+    "tags": ["customer-service"],
+    "projects": [],
+    "letters": []
+  },
+  {
+    "id": "oberweis-crew",
+    "organization": "Oberweis Dairy",
+    "position": "Crew Member",
+    "type": "job",
+    "start": "2023-08",
+    "end": "2024-01",
+    "location": "St. Charles, IL",
+    "summary": "Crew member in a busy dairy store.",
+    "duties": [
+      "Worked with a restaurant crew to deliver high-quality service in a busy dairy store",
+      "Welcomed hundreds of customers, taking orders and answering requests, questions, and comments",
+      "Cleaned equipment and closed the shop to be ready for the next morning"
+    ],
+    "tags": ["customer-service"],
+    "projects": [],
+    "letters": []
+  }
+]

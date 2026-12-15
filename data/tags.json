@@ -1,0 +1,37 @@
+[
+  { "id": "csharp", "type": "language", "name": "C#" },
+  { "id": "html", "type": "language", "name": "HTML" },
+  { "id": "css", "type": "language", "name": "CSS" },
+  { "id": "javascript", "type": "language", "name": "JavaScript" },
+  { "id": "gdscript", "type": "language", "name": "GDScript" },
+  { "id": "spanish", "type": "language", "name": "Spanish" },
+
+  { "id": "unity", "type": "tool", "name": "Unity" },
+  { "id": "godot", "type": "tool", "name": "Godot" },
+  { "id": "unreal", "type": "tool", "name": "Unreal Engine" },
+  { "id": "scratch", "type": "tool", "name": "Scratch" },
+  { "id": "davinci-resolve", "type": "tool", "name": "DaVinci Resolve" },
+  { "id": "adobe", "type": "tool", "name": "Adobe Creative Cloud" },
+  { "id": "microsoft-office", "type": "tool", "name": "Microsoft Office" },
+  { "id": "excel", "type": "tool", "name": "Excel" },
+  { "id": "google-workspace", "type": "tool", "name": "Google Workspace" },
+  { "id": "supabase", "type": "tool", "name": "Supabase" },
+  { "id": "stripe", "type": "tool", "name": "Stripe" },
+  { "id": "windows", "type": "tool", "name": "Windows" },
+  { "id": "linux", "type": "tool", "name": "Linux" },
+  { "id": "ai-tools", "type": "tool", "name": "AI tools" },
+
+  { "id": "software-dev", "type": "field", "name": "Software Development" },
+  { "id": "web-dev", "type": "field", "name": "Web Development" },
+  { "id": "game-dev", "type": "field", "name": "Game Development" },
+  { "id": "automation", "type": "field", "name": "Automation" },
+  { "id": "networking", "type": "field", "name": "Networking" },
+  { "id": "it-support", "type": "field", "name": "IT Support" },
+  { "id": "cybersecurity", "type": "field", "name": "Cybersecurity" },
+  { "id": "digital-forensics", "type": "field", "name": "Digital Forensics" },
+  { "id": "hardware", "type": "field", "name": "Hardware and Troubleshooting" },
+  { "id": "video-editing", "type": "field", "name": "Video Editing" },
+  { "id": "customer-service", "type": "field", "name": "Customer Service" },
+
+  { "id": "mos-excel", "type": "certification", "name": "MOS Excel Associate" }
+]
