@@ -1,0 +1,57 @@
+[
+  {
+    "title": "IT Support & Systems",
+    "items": [
+      { "name": "Windows", "tag": "windows" },
+      { "name": "Linux", "tag": "linux" },
+      { "name": "Computer Hardware & Troubleshooting", "tag": "hardware" }
+    ]
+  },
+  {
+    "title": "Networking & Security",
+    "items": [
+      { "name": "Networking Fundamentals", "tag": "networking" },
+      { "name": "Cybersecurity", "tag": "cybersecurity" },
+      { "name": "Digital Forensics", "tag": "digital-forensics" }
+    ]
+  },
+  {
+    "title": "Programming Languages",
+    "items": [
+      { "name": "C#", "level": "Experienced", "tag": "csharp" },
+      { "name": "HTML", "level": "Intermediate", "tag": "html" },
+      { "name": "CSS", "level": "Intermediate", "tag": "css" },
+      { "name": "GDScript", "level": "Intermediate", "tag": "gdscript" },
+      { "name": "JavaScript", "level": "Basic", "tag": "javascript" }
+    ]
+  },
+  {
+    "title": "Game Engines",
+    "items": [
+      { "name": "Unity", "level": "Experienced", "tag": "unity" },
+      { "name": "Scratch", "level": "Experienced", "tag": "scratch" },
+      { "name": "Godot", "level": "Intermediate", "tag": "godot" },
+      { "name": "Unreal Engine", "level": "Basic", "tag": "unreal" }
+    ]
+  },
+  {
+    "title": "Tools",
+    "items": [
+      { "name": "Microsoft Office", "level": "Experienced", "tag": "microsoft-office" },
+      { "name": "Excel (MOS Associate certified)", "tag": "excel" },
+      { "name": "Google Workspace", "tag": "google-workspace" },
+      { "name": "DaVinci Resolve", "level": "Intermediate", "tag": "davinci-resolve" },
+      { "name": "Adobe Creative Cloud", "level": "Basic", "tag": "adobe" },
+      { "name": "AI tools (Claude, Gemini, GitHub Copilot, ChatGPT)", "tag": "ai-tools" }
+    ]
+  },
+  {
+    "title": "Languages and Other",
+    "items": [
+      { "name": "English", "level": "Fluent" },
+      { "name": "Spanish", "level": "Intermediate", "tag": "spanish" },
+      { "name": "75+ WPM typing" },
+      { "name": "Written and verbal communication" }
+    ]
+  }
+]

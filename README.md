@@ -16,13 +16,29 @@ change all of it myself.
 ## Project layout
 
 ```
-index.html              page structure
-style.css, mediaqueries.css   styling
-script.js, pageStyleSelector.js   behavior (theme switcher, menus)
+index.html              page shell (sections are built by JavaScript)
+css/                    theme.css (colors), base.css (layout), components.css
+js/main.js              entry point: loads data, builds sections, starts router
+js/sections/            one file per page section (projects, education, timeline, ...)
+js/filters.js           the reusable search / filter / sort panel
+js/router.js            links like #projects?tools=csharp&sort=pride
+js/timeline-events.js   turns all the data into timeline events
 data/                   all portfolio content as JSON (see below)
+docs/                   resume and REDACTED transcripts (never commit raw transcripts)
 scripts/validate-data.mjs   checks the data files for mistakes
-assets/                 images, resume, demo video
+assets/                 images
 ```
+
+## Running it locally
+
+The page loads its data with `fetch`, which browsers block on `file://`, so
+use a tiny local server from this folder:
+
+```
+python3 -m http.server 8000
+```
+
+then open http://localhost:8000. (Netlify serves it normally.)
 
 ## Editing content
 
@@ -48,3 +64,10 @@ branch deploys, so changes can be viewed at a separate URL without touching the
 live site. Merging into `main` is what publishes.
 
 To get back to the original version at any time: `git checkout v1-original`.
+
+## Notes on data files
+
+- `notes` fields (e.g. in `education.json`) are private reminders and are not shown on the site.
+- Entries with `"draft": true` (see `goals.json`) are placeholder text to review.
+- Set `"showEmptySections": true` in `data/site.json` to show placeholders for sections with no data yet.
+- Transcripts in `docs/transcripts/` are redacted image-only copies. Do not add originals.

@@ -9,9 +9,12 @@
     "endIsExpected": true,
     "honors": "4.0 GPA, honors",
     "location": "Elgin, IL",
-    "transcript": null,
+    "transcript": "docs/transcripts/ecc-unofficial-transcript-redacted.pdf",
     "coursework": null,
-    "certs": ["ecc-cns", "ecc-cuss"],
+    "certs": [
+      "ecc-cns",
+      "ecc-cuss"
+    ],
     "notes": null
   },
   {
@@ -24,7 +27,7 @@
     "endIsExpected": false,
     "honors": "4.23 GPA",
     "location": null,
-    "transcript": null,
+    "transcript": "docs/transcripts/high-school-transcript-redacted.pdf",
     "coursework": null,
     "certs": [],
     "notes": "AP tests and any dual credit still to be listed"

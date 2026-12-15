@@ -1,0 +1,24 @@
+{
+  "name": "Aidan Cruz",
+  "headline": "IT Support & Network Specialist",
+  "tagline": "Honors student seeking help desk, IT support, and software development roles.",
+  "location": "South Elgin, IL",
+  "photo": "assets/aidan-profile-pic.webp",
+  "aboutPhoto": "assets/about-pic.webp",
+  "about": [
+    "I'm Aidan Cruz, a tech enthusiast who constantly looks to gain more experience and knowledge. Since I was a child I've been enamored with technology, and I took the opportunity to immerse myself in it whenever possible. Because of that, I became very computer literate and passionate about building a career in the field.",
+    "I'm finishing an associate's degree in Computer Information Systems at Elgin Community College with a 4.0 GPA, graduating in December 2026. Alongside the degree I'm earning Computer Network Specialist and Computer User Support Specialist certificates, and I represent students on the college's Academic Technology and AI Governance committees."
+  ],
+  "contact": {
+    "email": "aidancruz12@gmail.com",
+    "phone": "+19132263901",
+    "phoneDisplay": "913-226-3901",
+    "linkedin": "https://www.linkedin.com/in/aidan-cruz-7b4678281/",
+    "github": "https://github.com/aidanc71"
+  },
+  "resume": {
+    "onePage": "docs/resume/Aidan-Cruz-Resume.pdf",
+    "full": "docs/resume/Aidan-Cruz-Resume-Full.pdf"
+  },
+  "showEmptySections": false
+}

@@ -1,0 +1,1006 @@
+[
+  {
+    "id": "ecc-cis-105",
+    "education": "ecc-aas",
+    "code": "CIS 105",
+    "title": "Intro to Computer Programming",
+    "term": "Transfer credit",
+    "start": null,
+    "end": null,
+    "status": "transfer",
+    "grade": "CR",
+    "credits": 4,
+    "tags": [
+      "software-dev"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-eng-101",
+    "education": "ecc-aas",
+    "code": "ENG 101",
+    "title": "English Composition I",
+    "term": "Transfer credit",
+    "start": null,
+    "end": null,
+    "status": "transfer",
+    "grade": "CR",
+    "credits": 3,
+    "tags": [
+      "communication",
+      "general-education"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-lit-201",
+    "education": "ecc-aas",
+    "code": "LIT 201",
+    "title": "Intro to Literature: Fiction",
+    "term": "Transfer credit",
+    "start": null,
+    "end": null,
+    "status": "transfer",
+    "grade": "CR",
+    "credits": 3,
+    "tags": [
+      "general-education"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-bio-105",
+    "education": "ecc-aas",
+    "code": "BIO 105",
+    "title": "Survey of Environmental Biology",
+    "term": "Transfer credit",
+    "start": null,
+    "end": null,
+    "status": "transfer",
+    "grade": "CR",
+    "credits": 3,
+    "tags": [
+      "science"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-spn-201-credit",
+    "education": "ecc-aas",
+    "code": "SPN 201",
+    "title": "Intermediate Spanish I",
+    "term": "Transfer credit",
+    "start": null,
+    "end": null,
+    "status": "transfer",
+    "grade": "CR",
+    "credits": 4,
+    "tags": [
+      "spanish"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-his-115",
+    "education": "ecc-aas",
+    "code": "HIS 115",
+    "title": "History of World Civilization I",
+    "term": "Transfer credit",
+    "start": null,
+    "end": null,
+    "status": "transfer",
+    "grade": "CR",
+    "credits": 3,
+    "tags": [
+      "general-education"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-his-116",
+    "education": "ecc-aas",
+    "code": "HIS 116",
+    "title": "History of World Civilization II",
+    "term": "Transfer credit",
+    "start": null,
+    "end": null,
+    "status": "transfer",
+    "grade": "CR",
+    "credits": 3,
+    "tags": [
+      "general-education"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-mth-112",
+    "education": "ecc-aas",
+    "code": "MTH 112",
+    "title": "College Algebra",
+    "term": "Transfer credit",
+    "start": null,
+    "end": null,
+    "status": "transfer",
+    "grade": "CR",
+    "credits": 4,
+    "tags": [
+      "math"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-bus-100",
+    "education": "ecc-aas",
+    "code": "BUS 100",
+    "title": "Introduction to Business",
+    "term": "Fall 2025",
+    "start": "2025-08-18",
+    "end": "2025-12-11",
+    "status": "completed",
+    "grade": "A",
+    "credits": 3,
+    "tags": [
+      "business"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-cms-101",
+    "education": "ecc-aas",
+    "code": "CMS 101",
+    "title": "Fundamentals of Speech",
+    "term": "Fall 2025",
+    "start": "2025-08-18",
+    "end": "2025-12-11",
+    "status": "completed",
+    "grade": "A",
+    "credits": 3,
+    "tags": [
+      "communication"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-cis-110",
+    "education": "ecc-aas",
+    "code": "CIS 110",
+    "title": "Computer Concepts & Business",
+    "term": "Fall 2025",
+    "start": "2025-08-18",
+    "end": "2025-12-11",
+    "status": "completed",
+    "grade": "A",
+    "credits": 3,
+    "tags": [
+      "business"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-cis-121",
+    "education": "ecc-aas",
+    "code": "CIS 121",
+    "title": "Computer Science I",
+    "term": "Fall 2025",
+    "start": "2025-08-18",
+    "end": "2025-12-11",
+    "status": "completed",
+    "grade": "A",
+    "credits": 4,
+    "tags": [
+      "software-dev"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-cis-242",
+    "education": "ecc-aas",
+    "code": "CIS 242",
+    "title": "Spreadsheet Applications: Excel 2019",
+    "term": "Fall 2025",
+    "start": "2025-08-18",
+    "end": "2025-12-11",
+    "status": "completed",
+    "grade": "A",
+    "credits": 2,
+    "tags": [
+      "excel",
+      "microsoft-office"
+    ],
+    "certs": [
+      "mos-excel"
+    ],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-cis-253",
+    "education": "ecc-aas",
+    "code": "CIS 253",
+    "title": "Principles of Cyber Security",
+    "term": "Spring 2026",
+    "start": "2026-01-12",
+    "end": "2026-05-13",
+    "status": "completed",
+    "grade": "A",
+    "credits": 3,
+    "tags": [
+      "cybersecurity"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-cis-231",
+    "education": "ecc-aas",
+    "code": "CIS 231",
+    "title": "Intro to Windows OS",
+    "term": "Spring 2026",
+    "start": "2026-01-12",
+    "end": "2026-05-13",
+    "status": "completed",
+    "grade": "A",
+    "credits": 3,
+    "tags": [
+      "windows",
+      "it-support"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-cis-222",
+    "education": "ecc-aas",
+    "code": "CIS 222",
+    "title": "Linux Operating Systems",
+    "term": "Spring 2026",
+    "start": "2026-01-12",
+    "end": "2026-05-13",
+    "status": "completed",
+    "grade": "A",
+    "credits": 3,
+    "tags": [
+      "linux"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-cis-252",
+    "education": "ecc-aas",
+    "code": "CIS 252",
+    "title": "Network Fundamentals",
+    "term": "Spring 2026",
+    "start": "2026-01-12",
+    "end": "2026-05-13",
+    "status": "completed",
+    "grade": "A",
+    "credits": 3,
+    "tags": [
+      "networking"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-bus-101",
+    "education": "ecc-aas",
+    "code": "BUS 101",
+    "title": "Business Communications I",
+    "term": "Spring 2026",
+    "start": "2026-01-12",
+    "end": "2026-05-13",
+    "status": "completed",
+    "grade": "A",
+    "credits": 3,
+    "tags": [
+      "business",
+      "communication"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-hum-100",
+    "education": "ecc-aas",
+    "code": "HUM 100",
+    "title": "Humanities Topics: Costa Rica Civilization (International)",
+    "term": "Summer 2026",
+    "start": "2026-06-01",
+    "end": "2026-08-06",
+    "status": "completed",
+    "grade": "A",
+    "credits": 3,
+    "tags": [
+      "general-education"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-spn-201-intl",
+    "education": "ecc-aas",
+    "code": "SPN 201",
+    "title": "Intermediate Spanish I (International)",
+    "term": "Summer 2026",
+    "start": "2026-06-01",
+    "end": "2026-08-06",
+    "status": "completed",
+    "grade": "A",
+    "credits": 4,
+    "tags": [
+      "spanish"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-cis-230",
+    "education": "ecc-aas",
+    "code": "CIS 230",
+    "title": "Computer Hardware & Troubleshooting",
+    "term": "Fall 2026",
+    "start": "2026-08-24",
+    "end": "2026-12-17",
+    "status": "in-progress",
+    "grade": null,
+    "credits": 0,
+    "tags": [
+      "hardware",
+      "it-support"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-cis-170",
+    "education": "ecc-aas",
+    "code": "CIS 170",
+    "title": "Intro to Digital Forensics",
+    "term": "Fall 2026",
+    "start": "2026-08-24",
+    "end": "2026-12-17",
+    "status": "in-progress",
+    "grade": null,
+    "credits": 0,
+    "tags": [
+      "digital-forensics",
+      "cybersecurity"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-cis-256",
+    "education": "ecc-aas",
+    "code": "CIS 256",
+    "title": "Network Administration: Microsoft",
+    "term": "Fall 2026",
+    "start": "2026-08-24",
+    "end": "2026-12-17",
+    "status": "in-progress",
+    "grade": null,
+    "credits": 0,
+    "tags": [
+      "networking",
+      "windows"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-cis-207",
+    "education": "ecc-aas",
+    "code": "CIS 207",
+    "title": "Python Programming II",
+    "term": "Fall 2026",
+    "start": "2026-08-24",
+    "end": "2026-12-17",
+    "status": "in-progress",
+    "grade": null,
+    "credits": 0,
+    "tags": [
+      "python",
+      "software-dev"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-cis-120",
+    "education": "ecc-aas",
+    "code": "CIS 120",
+    "title": "Cyberlaw and Ethics",
+    "term": "Spring 2027",
+    "start": "2027-01-19",
+    "end": "2027-05-19",
+    "status": "planned",
+    "grade": null,
+    "credits": 0,
+    "tags": [
+      "cybersecurity"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-cis-263",
+    "education": "ecc-aas",
+    "code": "CIS 263",
+    "title": "Ethical Hacking & Countermeasures",
+    "term": "Spring 2027",
+    "start": "2027-01-19",
+    "end": "2027-05-19",
+    "status": "planned",
+    "grade": null,
+    "credits": 0,
+    "tags": [
+      "cybersecurity"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "ecc-cis-210",
+    "education": "ecc-aas",
+    "code": "CIS 210",
+    "title": "Intro to Database Design/Management",
+    "term": "Spring 2027",
+    "start": "2027-01-19",
+    "end": "2027-05-19",
+    "status": "planned",
+    "grade": null,
+    "credits": 0,
+    "tags": [
+      "databases"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "hs-english-ii",
+    "education": "high-school",
+    "code": null,
+    "title": "High School English II",
+    "term": null,
+    "start": null,
+    "end": null,
+    "status": "completed",
+    "grade": "A-",
+    "credits": 2,
+    "tags": [
+      "communication"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "hs-american-lit",
+    "education": "high-school",
+    "code": null,
+    "title": "American Literature (English III)",
+    "term": null,
+    "start": null,
+    "end": null,
+    "status": "completed",
+    "grade": "A",
+    "credits": 2,
+    "tags": [
+      "communication"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "hs-ap-english-lang",
+    "education": "high-school",
+    "code": null,
+    "title": "AP English Language and Composition",
+    "term": null,
+    "start": null,
+    "end": null,
+    "status": "completed",
+    "grade": "A",
+    "credits": 2,
+    "tags": [
+      "communication",
+      "ap"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "hs-ap-english-lit",
+    "education": "high-school",
+    "code": null,
+    "title": "AP English Literature and Composition",
+    "term": null,
+    "start": null,
+    "end": null,
+    "status": "completed",
+    "grade": "A",
+    "credits": 2,
+    "tags": [
+      "communication",
+      "ap"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "hs-geometry",
+    "education": "high-school",
+    "code": null,
+    "title": "Geometry",
+    "term": null,
+    "start": null,
+    "end": null,
+    "status": "completed",
+    "grade": "A-",
+    "credits": 2,
+    "tags": [
+      "math"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "hs-algebra-ii",
+    "education": "high-school",
+    "code": null,
+    "title": "Algebra II",
+    "term": null,
+    "start": null,
+    "end": null,
+    "status": "completed",
+    "grade": "A-",
+    "credits": 2,
+    "tags": [
+      "math"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "hs-precalculus",
+    "education": "high-school",
+    "code": null,
+    "title": "Pre-calculus",
+    "term": null,
+    "start": null,
+    "end": null,
+    "status": "completed",
+    "grade": "B+",
+    "credits": 2,
+    "tags": [
+      "math"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "hs-ap-calculus-ab",
+    "education": "high-school",
+    "code": null,
+    "title": "AP Calculus AB",
+    "term": null,
+    "start": null,
+    "end": null,
+    "status": "completed",
+    "grade": "A-",
+    "credits": 2,
+    "tags": [
+      "math",
+      "ap"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "hs-health",
+    "education": "high-school",
+    "code": null,
+    "title": "High School Health (Accelerated)",
+    "term": null,
+    "start": null,
+    "end": null,
+    "status": "completed",
+    "grade": "B+",
+    "credits": 1,
+    "tags": [],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "hs-spanish-ii",
+    "education": "high-school",
+    "code": null,
+    "title": "Spanish II",
+    "term": null,
+    "start": null,
+    "end": null,
+    "status": "completed",
+    "grade": "A",
+    "credits": 2,
+    "tags": [
+      "spanish"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "hs-spanish-iii",
+    "education": "high-school",
+    "code": null,
+    "title": "Spanish III",
+    "term": null,
+    "start": null,
+    "end": null,
+    "status": "completed",
+    "grade": "A+",
+    "credits": 2,
+    "tags": [
+      "spanish"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "hs-discover-spanish",
+    "education": "high-school",
+    "code": null,
+    "title": "Discover Spanish",
+    "term": null,
+    "start": null,
+    "end": null,
+    "status": "completed",
+    "grade": "A+",
+    "credits": 2,
+    "tags": [
+      "spanish"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "hs-biology",
+    "education": "high-school",
+    "code": null,
+    "title": "Biology",
+    "term": null,
+    "start": null,
+    "end": null,
+    "status": "completed",
+    "grade": "B",
+    "credits": 2,
+    "tags": [
+      "science"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "hs-chemistry",
+    "education": "high-school",
+    "code": null,
+    "title": "Chemistry",
+    "term": null,
+    "start": null,
+    "end": null,
+    "status": "completed",
+    "grade": "B+",
+    "credits": 2,
+    "tags": [
+      "science"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "hs-ap-environmental-science",
+    "education": "high-school",
+    "code": null,
+    "title": "AP Environmental Science",
+    "term": null,
+    "start": null,
+    "end": null,
+    "status": "completed",
+    "grade": "A",
+    "credits": 2,
+    "tags": [
+      "science",
+      "ap"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "hs-stem-2-javascript",
+    "education": "high-school",
+    "code": null,
+    "title": "STEM 2 JavaScript (Accelerated)",
+    "term": null,
+    "start": null,
+    "end": null,
+    "status": "completed",
+    "grade": "A-",
+    "credits": 2,
+    "tags": [
+      "javascript",
+      "web-dev",
+      "software-dev"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "hs-unity-2d",
+    "education": "high-school",
+    "code": null,
+    "title": "Complete C# Unity Game Develop 2D (Accelerated)",
+    "term": null,
+    "start": null,
+    "end": null,
+    "status": "completed",
+    "grade": "A",
+    "credits": 2,
+    "tags": [
+      "csharp",
+      "unity",
+      "game-dev"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "hs-pixel-art",
+    "education": "high-school",
+    "code": null,
+    "title": "Pixel Art Fundamentals: Intro to 2D Game Pixel Art",
+    "term": null,
+    "start": null,
+    "end": null,
+    "status": "completed",
+    "grade": "A+",
+    "credits": 2,
+    "tags": [
+      "game-dev"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "hs-unity-turn-based",
+    "education": "high-school",
+    "code": null,
+    "title": "Unity Turn-Based Strategy Game: Intermediate C# Coding",
+    "term": null,
+    "start": null,
+    "end": null,
+    "status": "completed",
+    "grade": "A+",
+    "credits": 2,
+    "tags": [
+      "csharp",
+      "unity",
+      "game-dev"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "hs-ap-computer-science",
+    "education": "high-school",
+    "code": null,
+    "title": "AP Computer Science",
+    "term": null,
+    "start": null,
+    "end": null,
+    "status": "completed",
+    "grade": "A",
+    "credits": 2,
+    "tags": [
+      "software-dev",
+      "ap"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "hs-physical-education",
+    "education": "high-school",
+    "code": null,
+    "title": "Physical Education",
+    "term": null,
+    "start": null,
+    "end": null,
+    "status": "completed",
+    "grade": "A+",
+    "credits": 7,
+    "tags": [],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "hs-drivers-ed",
+    "education": "high-school",
+    "code": null,
+    "title": "Driver's Education (Green Light Driving School)",
+    "term": null,
+    "start": null,
+    "end": null,
+    "status": "completed",
+    "grade": "A+",
+    "credits": 0.5,
+    "tags": [],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "hs-us-government",
+    "education": "high-school",
+    "code": null,
+    "title": "US Government & Civics",
+    "term": null,
+    "start": null,
+    "end": null,
+    "status": "completed",
+    "grade": "A+",
+    "credits": 1,
+    "tags": [
+      "general-education"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "hs-personal-finance",
+    "education": "high-school",
+    "code": null,
+    "title": "Personal Finance (Consumer's Ed)",
+    "term": null,
+    "start": null,
+    "end": null,
+    "status": "completed",
+    "grade": "A+",
+    "credits": 1,
+    "tags": [
+      "business"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  },
+  {
+    "id": "hs-ap-world-history",
+    "education": "high-school",
+    "code": null,
+    "title": "AP World History (Modern)",
+    "term": null,
+    "start": null,
+    "end": null,
+    "status": "completed",
+    "grade": "A+",
+    "credits": 2,
+    "tags": [
+      "general-education",
+      "ap"
+    ],
+    "certs": [],
+    "projects": [],
+    "letters": [],
+    "link": null
+  }
+]

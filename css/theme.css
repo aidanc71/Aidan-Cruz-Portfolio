@@ -1,0 +1,94 @@
+/* THEMES
+   Every color on the site comes from the variables below. To change a theme,
+   edit its values here; to add one, copy a block, give it a new name, and add
+   it to the THEMES list in js/theme.js.
+
+   --bg        page background
+   --surface   cards and panels
+   --text      main text
+   --muted     secondary text
+   --accent    links, buttons, highlights
+   --on-accent text that sits on top of the accent color
+   --border    thin lines
+*/
+
+:root,
+[data-theme="dark"] {
+    --bg: #0e1116;
+    --surface: #171b22;
+    --text: #e8eaee;
+    --muted: #9aa3b2;
+    --accent: #7ee7a8;
+    --on-accent: #08130d;
+    --border: #2a303a;
+}
+
+[data-theme="light"] {
+    --bg: #ffffff;
+    --surface: #f4f6f9;
+    --text: #14161a;
+    --muted: #566070;
+    --accent: #1556c0;
+    --on-accent: #ffffff;
+    --border: #dfe3ea;
+}
+
+[data-theme="red"] {
+    --bg: #2a0f12;
+    --surface: #3a1519;
+    --text: #fff1f1;
+    --muted: #e0b4b4;
+    --accent: #ff7b7b;
+    --on-accent: #2a0f12;
+    --border: #5a2429;
+}
+
+[data-theme="orange"] {
+    --bg: #2a1708;
+    --surface: #3b2210;
+    --text: #fff4e8;
+    --muted: #e4c3a0;
+    --accent: #ffa94d;
+    --on-accent: #2a1708;
+    --border: #5a3a1c;
+}
+
+[data-theme="yellow"] {
+    --bg: #fffbe6;
+    --surface: #fff3b0;
+    --text: #2a2400;
+    --muted: #6b5d00;
+    --accent: #7a5c00;
+    --on-accent: #fffbe6;
+    --border: #e8d56a;
+}
+
+[data-theme="green"] {
+    --bg: #0f2418;
+    --surface: #163323;
+    --text: #ecfff3;
+    --muted: #a5d3b6;
+    --accent: #5fd68a;
+    --on-accent: #0f2418;
+    --border: #24503a;
+}
+
+[data-theme="blue"] {
+    --bg: #0f1b33;
+    --surface: #16264a;
+    --text: #eaf1ff;
+    --muted: #a9bde3;
+    --accent: #6ea8ff;
+    --on-accent: #0f1b33;
+    --border: #25396a;
+}
+
+[data-theme="purple"] {
+    --bg: #1c1230;
+    --surface: #271a44;
+    --text: #f3ecff;
+    --muted: #c9b5ea;
+    --accent: #c39bff;
+    --on-accent: #1c1230;
+    --border: #3d2a68;
+}

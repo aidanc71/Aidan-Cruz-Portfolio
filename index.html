@@ -1,548 +1,59 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aidan Cruz Portfolio</title>
-    <link rel="stylesheet" href="style.css"/>
-    <link rel="stylesheet" href="mediaqueries.css"/>
-    <script src="https://kit.fontawesome.com/7e2749952b.js" crossorigin="anonymous"></script>
+    <title>Aidan Cruz | IT Support & Network Specialist</title>
+    <meta name="description" content="Portfolio of Aidan Cruz: honors Computer Information Systems student seeking help desk, IT support, and software development roles. Projects, certifications, coursework, experience, and a full timeline.">
+    <meta name="theme-color" content="#0e1116">
+
+    <!-- Link previews (LinkedIn, Slack, iMessage, etc.) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Aidan Cruz | IT Support & Network Specialist">
+    <meta property="og:description" content="Honors CIS student seeking help desk, IT support, and software development roles.">
+    <meta property="og:url" content="https://aidancruz.netlify.app">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+
+    <!-- Apply the saved theme before the page paints, to avoid a flash of the wrong colors -->
+    <script>
+        try {
+            var saved = localStorage.getItem("theme");
+            if (saved) document.documentElement.dataset.theme = saved;
+        } catch (e) { /* storage unavailable: keep the default */ }
+    </script>
 </head>
-<body onpageshow="destroyIncorrectPhone(); loadInitialStyle()">
-    <div class="disabled alert" id="copy-alert">
-        <span id="alert-message"></span>
-        <span class="close-btn" id="copy-alert-close-btn" onclick="closeAlert()">
-            <span class="fa-solid fa-circle-xmark"></span>
-        </span> 
-    </div>
-    <div class="bg-menu">
-        <div class = "bg-icon black-icon" id="bg-icon-black">
-        <img src="./assets/backgroundIcon.png"  onclick="toggleBgMenu()" alt="Change Background" id ="page-style-toggle" aria-label="Switch Style"/>
-        </div>
-        <div class ="bg-icon white-icon disabled" id ="bg-icon-white">
-        <img src="./assets/whiteBackgroundIcon.png"  onclick="toggleBgMenu()" alt="Change Background" id ="page-style-toggle" aria-label="Switch Style"/>
-        </div>
-        <div class="bg-buttons-menu" id="background-buttons-menu">
-        <div class="bg-buttons" id="background-buttons">
-        <img src="./assets/bg buttons/white bg button.png" class="bg-button" id="white-style-button" onclick="toggleBgMenu()"/>
-        <img src="./assets/bg buttons/dark bg button.png" class="bg-button" id="dark-style-button" onclick="toggleBgMenu()"/>
-        <img src="./assets/bg buttons/red bg button.png" class="bg-button" id="red-style-button" onclick="toggleBgMenu()"/>
-        <img src="./assets/bg buttons/orange bg button.png" class="bg-button" id="orange-style-button" onclick="toggleBgMenu()"/>
-        <img src="./assets/bg buttons/yellow bg button.png" class="bg-button" id="yellow-style-button" onclick="toggleBgMenu()"/>
-        <img src="./assets/bg buttons/green bg button.png" class="bg-button" id="green-style-button" onclick="toggleBgMenu()"/>
-        <img src="./assets/bg buttons/blue bg button.png" class="bg-button" id="blue-style-button" onclick="toggleBgMenu()"/>
-        <img src="./assets/bg buttons/purple bg button.png" class="bg-button" id="purple-style-button" onclick="toggleBgMenu()"/>
-        </div>
-        </div>
-    </div>
-    <nav id="desktop-nav">
-        <div class="logo">Aidan Cruz</div>
-        <div>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </div>
-    </nav>
-    <nav id ="hamburger-nav">
-        <div class="logo">Aidan Cruz</div>
-        <div class="hamburger-menu">
-            <div class="hamburger-icon" onclick="toggleMenu()">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-            <div class="menu-links">
-                <li><a href="#about" onclick="toggleMenu()">About</a></li>
-                <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
-                <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-                <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-            </div>
-        </div>
-    </nav>
-    <section id="profile">
-        <div class="section_pic-container">
-            <img src="./assets/aidan-profile-pic.png" alt="Aidan Cruz Picture"/>
-        </div>
-        <div class="section_text">
-            <p class="section_text_p1" id="intro-text">Hi, I'm</p>
-            <h1 class="title" id="name-text">Aidan Cruz</h1>
-            <p class="section_text_p2 type-animation-text">Aspiring <Code class="space-character">&nbsp;</Code><span></span></p>
-            <div class="btn-container">
-                <button class="btn btn-color-2" onclick="window.open('./assets/resume.pdf')">
-                    View Resume
-                </button>
-                <a href="#contact">
-                <button class="btn btn-color-1">
-                    Contact Me
-                </button>
-                </a>
-            </div>
-            <div id="socials-container">
-                        <a href="mailto:aidancruz12@gmail.com" class="black-icon">
-                            <img src="./assets/email.png"
-                            alt="My Email"
-                            class="icon"/>
-                        </a>
-                        <a href="mailto:aidancruz12@gmail.com" class="white-icon disabled">
-                            <img src="./assets/white emai icon.png"
-                            alt="My Email"
-                            class="icon"/>
-                        </a>
-                        
-                        <a class="disabled" href="tel:+19132263901" id="mobile-phone">
-                        <img src="./assets/phone.png"
-                        alt="My Phone #"
-                        class="icon"
-                        />
-                        </a>
-                        <a class="disabled" href="tel:+19132263901" id="mobile-phone-white">
-                            <img src="./assets/white phone icon.png"
-                            alt="My Phone #"
-                            class="icon"
-                            />
-                            </a>
-                        <span class="disabled" id="desktop-phone">
-                        <img class="icon"
-                        onclick="copyNumber()"
-                        alt="My Phone #"
-                        src="./assets/phone.png"
-                        />
-                        </span>
-                        <span class="disabled" id="desktop-phone-white">
-                            <img class="icon"
-                            onclick="copyNumber()"
-                            alt="My Phone #"
-                            src="./assets/white phone icon.png"
-                            />
-                            </span>
-                <a href="https://www.linkedin.com/in/aidan-cruz-7b4678281/" target="_blank" class="black-icon">
-                    <img src="./assets/linkedin.png" 
-                    alt="My LinkedIn Profile" 
-                    class="icon"/>
-                </a>
-                <a href="https://www.linkedin.com/in/aidan-cruz-7b4678281/" target="_blank" class="white-icon disabled">
-                    <img src="./assets/linkedin white icon.png" 
-                    alt="My LinkedIn Profile" 
-                    class="icon"/>
-                </a>
-                <a href="https://github.com/aidanc71" target="_blank" class="black-icon">
-                    <img src="./assets/github.png" 
-                    alt="My Github Profile" 
-                    class="icon"/>
-                </a>
-                <a href="https://github.com/aidanc71" target="_blank" class="white-icon disabled">
-                    <img src="./assets/github white icon.png" 
-                    alt="My Github Profile" 
-                    class="icon"/>
-                </a>
-                <a href="https://profile.indeed.com/?hl=en_US&co=US&from=gnav-homepage" target="_blank" class="black-icon">
-                    <img src="./assets/indeed.png"
-                    alt ="Indeed Icon"
-                    class="icon"/>
-                </a>
-                <a href="https://profile.indeed.com/?hl=en_US&co=US&from=gnav-homepage" target="_blank" class="white-icon disabled">
-                    <img src="./assets/indeed white icon.png"
-                    alt ="Indeed Icon"
-                    class="icon"/>
-                </a>
-            </div>
-        </div>
-    </section>
-   <section id="about">
-    <br>
-    <br>
-        <p class="section_text_p1"> Discover More</p>
-        <h1 class="title">About Me</h1>
-        <div class="section-container">
-            <div class="section_pic-container">
-                <img src="./assets/about-pic.png"
-                alt="Profile Picture"
-                class="about-pic"/>
-            </div>
-            <div class="about-details-container">
-                <div class="about-containers">
-                <div class="details-container">
-                    <img src="./assets/brief case icon.png" 
-                    alt="Experience Icon" 
-                    class="icon"/>
-                    <h3>Job Experience</h3>
-                    <p> 21 Months <br/> Customer Service</p>
-                </div>
-            <div class="details-container">
-                    <img src="./assets/school icon.png" 
-                    alt="Education Icon" 
-                    class="icon"/>
-                    <h3>Education</h3>
-                    <p>Highschool Diploma <br/>Attending ECC</p> 
-                </div>
-                </div> 
-                <div class="text-container">
-                    <p>
-                        I'm Aidan Cruz, a 19-year-old tech enthusiast who constantly looks to gain more experience and knowledge. Since a child, I've been enamored with technology, and I took the opportunity to immerse myself in it whenever possible. Because of this, I became very computer literate and passionate about exploring a career in the field. Currently, I'm working towards an associate's degree in an information systems program at Elgin Community College. I will be graduating December 2026.
-                    </p>
-                </div>
-            </div>
-        </div>
-        <a href="#experience"><img src="./assets/arrow.png" alt="Arrow Icon" class="icon arrow"/></a>
-    </section>
-    <section id="experience">
-        <p class="section_text_p1">Explore My</p>
-        <h1 class="title">Skill Experience</h1>
-        <div class="experience-details-container">
-            <div class="about-containers">
-                <div class="details-container">
-                    <h2 class="experience-sub-title">Coding Languages</h2>
-                    <div class="article-container">
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience Icon"
-                            class="icon"
-                            />
-                            <div>
-                                <h3>HTML</h3>
-                                <p>Intermediate</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience Icon"
-                            class="icon"
-                            />
-                            <div>
-                                <h3>CSS</h3>
-                                <p>Intermediate</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience Icon"
-                            class="icon"
-                            />
-                            <div>
-                                <h3>JavaScript</h3>
-                                <p>Basic</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience Icon"
-                            class="icon"
-                            />
-                            <div>
-                                <h3>C#</h3>
-                                <p>Experienced</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience Icon"
-                            class="icon"
-                            />
-                            <div>
-                                <h3>GDScript</h3>
-                                <p>Intermediate</p>
-                            </div>
-                        </article>
-                    </div>
-                </div>
-                <div class="details-container">
-                    <h2 class="experience-sub-title">Game Engines</h2>
-                    <div class="article-container">
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience Icon"
-                            class="icon"
-                            />
-                            <div>
-                                <h3>Unity</h3>
-                                <p>Experienced</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience Icon"
-                            class="icon"
-                            />
-                            <div>
-                                <h3>Unreal Engine</h3>
-                                <p>Basic</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience Icon"
-                            class="icon"
-                            />
-                            <div>
-                                <h3>Scratch</h3>
-                                <p>Experienced</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience Icon"
-                            class="icon"
-                            />
-                            <div>
-                                <h3>Godot</h3>
-                                <p>Intermediate</p>
-                            </div>
-                        </article>
-                    </div>
-                </div>
-                <div class="details-container">
-                    <h2 class="experience-sub-title">Other Apps</h2>
-                    <div class="article-container">
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience Icon"
-                            class="icon"
-                            />
-                            <div>
-                                <h3>Davinci Resolve</h3>
-                                <p>Intermediate</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience Icon"
-                            class="icon"
-                            />
-                            <div>
-                                <h3>Adobe Suite</h3>
-                                <p>Basic</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience Icon"
-                            class="icon"
-                            />
-                            <div>
-                                <h3>Microsoft Office</h3>
-                                <p>Experienced</p>
-                            </div>
-                        </article>
-                    </div>
-                </div>
-            </div>
-        </div>
-                <div class="details-container">
-                    <h2 class="experience-sub-title">Spoken Languages</h2>
-                    <div class="article-container">
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience Icon"
-                            class="icon"
-                            />
-                            <div>
-                                <h3>English</h3>
-                                <p>Fluent</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" 
-                            alt="Experience Icon"
-                            class="icon"
-                            />
-                            <div>
-                                <h3>Spanish</h3>
-                                <p>Intermediate</p>
-                            </div>
-                        </article>
-                    </div>
-                </div>
-               
-        <a href="#projects"><img src="./assets/arrow.png" alt="Arrow Icon" class="icon arrow"/></a>
-    </section>
-    <section id="projects">
-        <p class="section_text_p1">See My Previous</p>
-        <h1 class="title">Projects</h1>
-        <div class="experience-details-container" style="width: 100%; display: flex; flex-wrap: wrap;">
-            <div class="about-containers" style="align-self: center;">
-                <div class="article-container">
-                    <div class="details-container color-container">
-                        <h2 class="project-title">
-                            <p style="color: white; display: flex; align-items: center; flex-wrap: wrap;">Finished: <img title="Finished" src="./assets/checkmarkWhite.png" style="width: fit-content; height: fit-content;"/>
-                           Under Development: <img title="Under Development" src="./assets/wrench.png" style="width: fit-content; height: fit-content;"/>
-                            Development Paused: <img title="Development Paused"src="./assets/pause.png" style="width: fit-content; height: fit-content;"/></p>
-                        </h2>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-                    </div>
+    <header class="site-header" id="site-header">
+        <!-- The nav and theme picker are built in js/nav.js -->
+    </header>
 
-                </div>
-            </div>
-        </div>
-        <div class="experience-details-container">
-            <div class="about-containers">
-            <div class="details-container color-container">
-                <div class="article-container">
-                    <img title="Finished" src="./assets/checkmarkWhite.png" class="project-status"/>
-                    <h2 class="project-title" style="margin-bottom: -5%;">Date Generator
-                        <br>
-                        <span class="project-subtitle">A C# program that generates dates into excel following a specific format</span>
-                    </h2> 
-                <div class="article-container">
-                    <img src="./assets/dateGeneratorPreview.png" 
-                    alt="Project 3"
-                    class="project-img"
-                    />
-                </div>
-                </div>
-                <div class="btn-container">
-                    <a href="https://youtu.be/Y3fVz0SeYLM" target="_blank">
-                        <button class="btn btn-color-2 project-btn">
-                        See In Action
-                        </button>
-                    </a>
-                    <a href="https://github.com/aidanc71/AutomatedDateEntry" target="_blank">
-                        <button class="btn btn-color-2 project-btn">
-                        Github
-                        </button>
-                    </a>
-                    
-                </div>
-            </div>
-            <div class="details-container color-container">
-                <div class="article-container">
-                    <img title="Development Paused" src="./assets/pause.png" class="project-status" style="height: 15%;"/>
-                    <h2 class="project-title" style="margin-bottom: -5%;">Jumpy Guy
-                        <br>
-                        <span class="project-subtitle">A simple computer platformer game made in Godot</span>
-                    </h2> 
-                    <img src="./assets/JumpyGuyPreview.png" 
-                    alt="Project 1"
-                    class="project-img"
-                    />
-                </div>
-                <div class="btn-container" style="margin-top: 5%;">
-                    <a href="https://jumpyguy.netlify.app" target="_blank">
-                        <button class="btn btn-color-2 project-btn">
-                        See In Action
-                        </button>
-                    </a>
- <!--                     <a href="https://github.com/aidanc71/Godot-Web-Game" target="_blank">
-                        <button class="btn btn-color-2 project-btn">
-                        Github
-                        </button>
-                    </a>
-                -->                </div>
-            </div>
-  <!--TempChange          <div class="details-container color-container">
-                <div class="article-container">
-                    <h2 class="project-title" style="margin-bottom: -5%;">Dot Dash
-                        <br>
-                        <span class="project-subtitle">A</span>
-                    </h2> 
-                    <img src="./assets/DotDashPreview.png" 
-                    alt="Project 2"
-                    class="project-img"
-                    />
-                </div>
-                <div class="btn-container" style="margin-top: 5%;">
-                    <a href="https://dotduel.netlify.app" target="_blank">
-                        <button class="btn btn-color-2 project-btn">
-                        See In Action
-                        </button>
-                    </a>
-                    <a href="https://github.com/aidanc71/Dot-Dash" target="_blank">
-                        <button class="btn btn-color-2 project-btn">
-                        Github
-                        </button>
-                    </a>
-                </div>
-            </div> -->
-            <div class="details-container color-container">
-                <div class="article-container" style="position: relative;">
-                    <img title="Under Development" src="./assets/wrench.png" class="project-status"/>
-                    <h2 class="project-title" style="margin-bottom: -5%;">Maple Nails
-                        <br>
-                        <span class="project-subtitle">A web store for press-on nails</span>     
-                    </h2> 
-                    <img src="./assets/MapleNailsPreview.png" 
-                    alt="Project 2"
-                    class="project-img"
-                    />
-                </div>
-                <div class="btn-container" style="margin-top: 5%;">
-                    <a href="https://maplenails.netlify.app" target="_blank">
-                        <button class="btn btn-color-2 project-btn">
-                        See In Action
-                        </button>
-                    </a>
- <!--                  <a href="https://github.com/aidanc71/maple-nails" target="_blank">
-                        <button class="btn btn-color-2 project-btn">
-                        Github
-                        </button>
-                    </a>
--->                    
-                </div>
-            </div>
-        </div>
-        </div>
-        <a href="#contact"><img src="./assets/arrow.png" alt="Arrow Icon" class="icon arrow"/></a>
-    </section>
-    <section id="contact">
-        <p class="section_text_p1">Interested? Feel free to</p>
-        <h1 class="title">Contact Me</h1>
-        <div class="contact-info-upper-container">
-            <div class="contact-info-container">
-                <a href="mailto:aidancruz12@gmail.com">
-                <img src="./assets/email.png"
-                alt ="Email Icon"
-                class="icon"
-                />
-                <p>aidancruz12@gmail.com</a></p>
-            </div>
-            <div class="contact-info-container">
-                <a href="https://www.linkedin.com/in/aidan-cruz-7b4678281/" target="_blank">
-                <img src="./assets/linkedin.png"
-                alt ="Linkedin Icon"
-                class="icon"
-                />
-                <p>LinkedIn</a></p>
-            </div>
-            <div class="contact-info-container">
-                <a href="https://profile.indeed.com/?hl=en_US&co=US&from=gnav-homepage" target="_blank">
-                <img src="./assets/indeed.png"
-                alt ="Indeed Icon"
-                class="icon"
-                />
-                <p><a href="https://profile.indeed.com/?hl=en_US&co=US&from=gnav-homepage" target="_blank">Indeed</a></p>
-            </div>
-            <div class="disabled" id="bottom-mobile-phone">
-                <a href="tel:+19132263901">
-                <img src="./assets/phone.png"
-                alt ="Phone Icon"
-                class="icon"/>
-                <p>913-226-3901</a></p>
-            </div>
-            <div class="disabled" id="bottom-desktop-phone">
-                <img src="./assets/phone.png"
-                onclick="copyNumber()"
-                alt ="Phone Icon"
-                class="icon"/>
-                <p>913-226-3901</p>
-            </div>
-        </div>
-    </section>
-    <footer>
-        <nav>
-            <div class="nav-links-container">
-                <ul class="nav-links">
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#experience">Experience</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </div>
-        </nav>
-        <p>Copyright &#169; 2024 Aidan Cruz. All Rights Reserved.</p>
+    <main id="main">
+        <p class="loading" id="loading">Loading portfolio…</p>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="year">2026</span> Aidan Cruz. Built with HTML, CSS, and JavaScript, with AI assistance.</p>
     </footer>
-    <script src="script.js"> </script>
-    <script src="pageStyleSelector.js"> </script>
+
+    <noscript>
+        <div class="noscript">
+            <h1>Aidan Cruz</h1>
+            <p>IT Support &amp; Network Specialist. Honors student (4.0 GPA) in Computer Information Systems at Elgin Community College, graduating December 2026.</p>
+            <p>This site uses JavaScript to show my projects, certifications, and timeline. You can still reach me:
+                <a href="mailto:aidancruz12@gmail.com">aidancruz12@gmail.com</a> ·
+                <a href="https://github.com/aidanc71">GitHub</a> ·
+                <a href="docs/resume/Aidan-Cruz-Resume.pdf">Resume (PDF)</a></p>
+        </div>
+    </noscript>
+
+    <script type="module" src="js/main.js"></script>
 </body>
 </html>

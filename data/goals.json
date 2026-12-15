@@ -1,0 +1,45 @@
+[
+  {
+    "id": "focus-degree",
+    "type": "focus",
+    "title": "Finishing my degree and certificates",
+    "description": "Completing my AAS in Computer Information Systems in December 2026, along with the Computer Network Specialist and Computer User Support Specialist certificates.",
+    "draft": true
+  },
+  {
+    "id": "focus-projects",
+    "type": "focus",
+    "title": "Building and shipping projects",
+    "description": "Continuing work on Maple Nails, my e-commerce store with Stripe payments and a Supabase database, and returning to my games.",
+    "projects": ["maple-nails", "jumpy-guy"],
+    "draft": true
+  },
+  {
+    "id": "goal-first-role",
+    "type": "goal",
+    "title": "Start my career in tech",
+    "description": "Land a help desk, IT support, or software development role where I can keep learning while helping people solve real problems.",
+    "draft": true
+  },
+  {
+    "id": "value-community",
+    "type": "value",
+    "title": "Serving the community",
+    "description": "I want my work to help people, whether that's a customer at the counter, a student on a committee, or a user stuck on a technical problem.",
+    "draft": true
+  },
+  {
+    "id": "value-learning",
+    "type": "value",
+    "title": "Always learning",
+    "description": "I look for ways to gain more experience and knowledge, and I'm comfortable teaching myself new tools and skills.",
+    "draft": true
+  },
+  {
+    "id": "value-independence",
+    "type": "value",
+    "title": "Self-discipline and independence",
+    "description": "Years of online coursework and remote project work taught me to manage my own time and finish what I start.",
+    "draft": true
+  }
+]
