@@ -61,7 +61,8 @@ nothing else to install.
 
 Work happens on the `redesign` branch. Netlify builds non-production branches as
 branch deploys, so changes can be viewed at a separate URL without touching the
-live site. Merging into `main` is what publishes.
+live site. Merging into `main` is what publishes. The `redesign` branch builds at
+https://redesign--aidancruz.netlify.app (previews only; the live site is unaffected).
 
 To get back to the original version at any time: `git checkout v1-original`.
 
