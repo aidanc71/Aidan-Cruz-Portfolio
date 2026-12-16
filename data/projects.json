@@ -47,7 +47,7 @@
     "summary": "A full-stack online store for press-on nails",
     "details": "React storefront with user accounts, style filters, and a cart, backed by a Node.js/Express API and a PostgreSQL database on Supabase. Stripe checkout (in test mode) prices every order on the server, so totals can't be changed from the browser. Product search is in progress. Built with AI tools such as Claude to speed development.",
     "status": "in-progress",
-    "started": null,
+    "started": "2025-12-23",
     "updated": "2026-08-19",
     "completed": null,
     "pride": null,
