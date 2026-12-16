@@ -15,6 +15,9 @@ export async function loadData() {
     );
     const data = Object.fromEntries(loaded);
 
+    // Projects marked "hidden": true stay in the file but never appear on the site.
+    data.projects = data.projects.filter((project) => !project.hidden);
+
     // data.byId.projects.get("jumpy-guy") -> that project
     data.byId = {};
     for (const [name, rows] of Object.entries(data)) {

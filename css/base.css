@@ -25,7 +25,7 @@ h1, h2, h3, h4 { line-height: 1.25; margin: 0 0 0.5rem; }
 p { margin: 0 0 1rem; }
 a { color: var(--accent); }
 a:hover { text-decoration-thickness: 2px; }
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 ul { margin: 0; padding: 0; list-style: none; }
 
 :focus-visible {
@@ -109,10 +109,11 @@ section:nth-of-type(even) { background: color-mix(in srgb, var(--surface) 45%, v
 
 .header-tools { display: flex; align-items: center; gap: 0.5rem; }
 
-.menu-toggle { display: none; }
+/* Two classes, so these win over .btn in components.css */
+.header-tools .menu-toggle { display: none; }
 
-@media (max-width: 62rem) {
-    .menu-toggle { display: inline-flex; }
+@media (max-width: 66rem) {
+    .header-tools .menu-toggle { display: inline-flex; }
     .nav-links {
         display: none;
         position: absolute;

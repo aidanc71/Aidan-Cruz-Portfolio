@@ -45,8 +45,8 @@ export function createAbout(data) {
     const degree = education.find((e) => e.endIsExpected) ?? education[0];
     if (degree) {
         stats.push({
-            value: degree.endIsExpected ? `Graduating ${formatDate(degree.end)}` : `Graduated ${formatDate(degree.end)}`,
-            label: [degree.honors, degree.school].filter(Boolean).join(" · "),
+            value: formatDate(degree.end),
+            label: [degree.endIsExpected ? "expected graduation" : "graduated", degree.honors, degree.school].filter(Boolean).join(" · "),
         });
     }
     const earned = certifications.filter((c) => c.status === "earned").length;
@@ -55,7 +55,7 @@ export function createAbout(data) {
         stats.push({ value: `${earned} earned`, label: `certifications, plus ${inProgress} in progress` });
     }
     if (projects.length) {
-        stats.push({ value: String(projects.length), label: "projects built and published" });
+        stats.push({ value: String(projects.length), label: "featured projects" });
     }
 
     shell.container.append(

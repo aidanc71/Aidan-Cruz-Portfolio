@@ -40,5 +40,19 @@
     "courses": [],
     "activeFor": [],
     "badge": null
+  },
+  {
+    "id": "ecc-cyber",
+    "name": "Cybersecurity Vocational Specialist Certificate",
+    "provider": "Elgin Community College",
+    "field": "Cybersecurity",
+    "description": null,
+    "status": "planned",
+    "earned": null,
+    "expires": null,
+    "links": { "credential": null, "coursework": null },
+    "courses": ["ecc-cis-253", "ecc-cis-120", "ecc-cis-263"],
+    "activeFor": [],
+    "badge": null
   }
 ]

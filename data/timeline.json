@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "id": "ecc-cyber-semester",
+    "date": "2027-01",
+    "endDate": "2027-05",
+    "category": "education",
+    "importance": "standard",
+    "title": "Extra semester at ECC: cybersecurity certificate",
+    "description": "Planned: Cyberlaw and Ethics, Ethical Hacking, and Database Design after finishing my AAS.",
+    "tags": ["cybersecurity", "databases"],
+    "link": "#certifications?ids=ecc-cyber"
+  }
+]
