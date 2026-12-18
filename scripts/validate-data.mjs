@@ -72,6 +72,16 @@ for (const row of data.involvement) {
   }
 }
 
+// The default project order in site.json should list every visible project once.
+const order = read("site").projectOrder ?? [];
+for (const id of order) {
+  if (!idsOf("projects").has(id)) problem(`site: "projectOrder" has unknown project id "${id}"`);
+}
+if (new Set(order).size !== order.length) problem('site: "projectOrder" lists a project twice');
+for (const row of data.projects) {
+  if (!row.hidden && !order.includes(row.id)) problem(`projects/${row.id}: missing from "projectOrder" in site.json`);
+}
+
 // 3. Links that only work on your own computer will be broken for visitors.
 for (const [file, rows] of Object.entries(data)) {
   const text = JSON.stringify(rows);

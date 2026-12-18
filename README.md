@@ -58,6 +58,18 @@ It reports unknown tags, broken cross-references, duplicate IDs, and links that
 only work on a local computer. Needs [Node.js](https://nodejs.org) 18 or newer;
 nothing else to install.
 
+### Changing the default project order
+
+Projects are shown in the order listed in `projectOrder` in `data/site.json`,
+proudest first:
+
+```
+"projectOrder": ["date-generator", "maple-nails", "jumpy-guy"],
+```
+
+Move the ids around to re-rank. Each id matches a project's `id` in
+`data/projects.json`; projects left out of the list are shown last.
+
 ## Previewing changes safely
 
 Work happens on the `redesign` branch. Netlify builds non-production branches as

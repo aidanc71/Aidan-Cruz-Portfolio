@@ -128,7 +128,7 @@ button.chip[aria-pressed="true"] { background: var(--accent); border-color: var(
 
 .empty-results { padding: 2rem; text-align: center; color: var(--muted); border: 1px dashed var(--border); border-radius: 1rem; }
 
-/* ---------- Help tooltip (the "?" next to Pride) ---------- */
+/* ---------- Help tooltip (the "?" next to "Sort by") ---------- */
 
 .help { position: relative; display: inline-flex; }
 .help-button {

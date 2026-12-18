@@ -1,6 +1,6 @@
 // Projects: searchable, filterable, sortable.
 
-import { h, helpTip } from "../dom.js";
+import { h } from "../dom.js";
 import { dateValue, formatDate } from "../dates.js";
 import { createFilterPanel, filterItems, sortItems, byText, byNumber } from "../filters.js";
 import { emptySection, linkButton, sectionShell } from "../section.js";
@@ -15,7 +15,7 @@ const STATUS_LABELS = {
 };
 
 const PRIDE_EXPLANATION =
-    "Pride: I gave each project a score from 1 to 10 based on how proud I am to showcase it. It's a personal rating, not a measure of size or difficulty.";
+    "By default, projects are sorted by how proud I am to showcase them, starting with the one I'm proudest of.";
 
 export function create(data) {
     const projects = data.projects;
@@ -23,7 +23,7 @@ export function create(data) {
         id: "projects",
         eyebrow: "See my work",
         title: "Projects",
-        lede: "Filter by language, tool, field, or certification, or sort by date or pride.",
+        lede: "Filter by language, tool, field, or certification, or change the sort order.",
     });
     if (!projects.length) {
         const section = emptySection(data, shell, "Projects are coming soon.");
@@ -58,7 +58,7 @@ export function create(data) {
     };
 
     const sorts = [
-        { id: "pride", label: "Pride (highest first)", compare: byNumber((p) => p.pride) },
+        { id: "pride", label: "Default (Pride)", compare: byNumber((p) => p.rank, "asc") },
         { id: "updated", label: "Recently updated", compare: byNumber((p) => dateValue(p.updated)) },
         { id: "started-new", label: "Date started (newest)", compare: byNumber((p) => dateValue(p.started)) },
         { id: "started-old", label: "Date started (oldest)", compare: byNumber((p) => dateValue(p.started), "asc") },
@@ -115,7 +115,6 @@ export function create(data) {
                 h("p", { class: "summary" }, p.summary),
                 p.details ? h("p", { class: "details" }, p.details) : null,
                 dates.length ? h("p", { class: "meta" }, dates.join(" · ")) : null,
-                p.pride != null ? h("p", { class: "meta" }, `Pride: ${p.pride}/10 `, helpTip(PRIDE_EXPLANATION, "About pride")) : null,
                 h("div", { class: "chips" }, p.tags.map((id) => h("a", { class: "chip", href: tagHref(data, id, "projects") }, tagLabel(data, id)))),
                 p.certs.length
                     ? h(

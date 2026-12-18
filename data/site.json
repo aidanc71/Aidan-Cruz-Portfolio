@@ -20,5 +20,6 @@
     "onePage": "docs/resume/Aidan-Cruz-Resume.pdf",
     "full": "docs/resume/Aidan-Cruz-Resume-Full.pdf"
   },
+  "projectOrder": ["date-generator", "maple-nails", "jumpy-guy"],
   "showEmptySections": false
 }

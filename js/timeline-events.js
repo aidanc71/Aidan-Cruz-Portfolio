@@ -79,7 +79,7 @@ export function buildEvents(data) {
 
     for (const p of data.projects) {
         const start = p.started ?? p.completed ?? p.updated;
-        const important = p.featured || (p.pride ?? 0) >= 7;
+        const important = p.featured || p.rank === 1; // the top-ranked project counts as a milestone
         add({
             id: `project-${p.id}`,
             date: start,
