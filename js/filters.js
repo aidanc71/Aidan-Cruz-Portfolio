@@ -17,7 +17,7 @@ export function createFilterPanel({
     sorts = [],
     defaultSort = sorts[0]?.id,
     searchLabel = "Search",
-    sortHelp = null, // text for the "?" next to "Sort by" (optional)
+    sortHelp = null, // text for a "?" shown inside the sort box while the default sort is chosen (optional)
     noun = "items",
     onChange,
 }) {
@@ -38,6 +38,15 @@ export function createFilterPanel({
         { id: `sort-${noun}`, onchange: () => { state.sort = sortSelect.value; changed(); } },
         sorts.map((sort) => h("option", { value: sort.id }, sort.label)),
     );
+
+    // A <select> can't contain a button, so the "?" is laid over the box. An invisible
+    // copy of the default option's name pushes it to the spot right after the text.
+    const defaultLabel = sorts.find((sort) => sort.id === defaultSort)?.label;
+    const sortHelpEl = sortHelp
+        ? h("span", { class: "sort-help" },
+              h("span", { class: "sort-help-spacer", "aria-hidden": "true" }, defaultLabel),
+              helpTip(sortHelp, "About the default order"))
+        : null;
 
     const chipButtons = new Map(); // "facetKey:value" -> button
     const facetEls = facets.map((facet) =>
@@ -82,13 +91,8 @@ export function createFilterPanel({
                 ? h(
                       "div",
                       { class: "field sort-field" },
-                      h(
-                          "span",
-                          { class: "label-row" },
-                          h("label", { for: `sort-${noun}` }, "Sort by"),
-                          sortHelp ? helpTip(sortHelp, "About the sort options") : null,
-                      ),
-                      sortSelect,
+                      h("label", { for: `sort-${noun}` }, "Sort by"),
+                      h("div", { class: "sort-box" }, sortSelect, sortHelpEl),
                   )
                 : null,
         ),
@@ -117,6 +121,7 @@ export function createFilterPanel({
     function sync() {
         searchInput.value = state.q;
         sortSelect.value = state.sort;
+        if (sortHelpEl) sortHelpEl.hidden = state.sort !== defaultSort;
         for (const [id, button] of chipButtons) {
             const [key, ...rest] = id.split(":");
             button.setAttribute("aria-pressed", String(state.selected[key].has(rest.join(":"))));
