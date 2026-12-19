@@ -1,18 +1,13 @@
 [
   {
-    "id": "focus-degree",
+    "id": "focus-certs-skills",
     "type": "focus",
-    "title": "Earning a cybersecurity certificate",
-    "description": "After graduating in December 2026, I'm staying at ECC for one final semester in spring 2027 to build on my networking and support background with a cybersecurity certificate.",
-    "draft": true
-  },
-  {
-    "id": "focus-projects",
-    "type": "focus",
-    "title": "Building and shipping projects",
-    "description": "Continuing work on Maple Nails, my e-commerce store with Stripe payments and a Supabase database, and returning to my games.",
-    "projects": ["maple-nails", "jumpy-guy"],
-    "draft": true
+    "title": "Acquiring certificates and skills",
+    "description": [
+      "After graduating in December 2026, I'm staying at ECC for one final semester in spring 2027 to learn new skills and earn a cybersecurity certificate. The lighter course load will also give me time to build my abilities outside of college.",
+      "I plan to work toward multiple CompTIA certifications, starting with A+, and build real-world projects that showcase what I've learned for each one.",
+      "I see AI as the most important area in tech right now, so I'm also targeting it for further learning, experience, and certifications."
+    ]
   },
   {
     "id": "goal-first-role",
@@ -32,14 +27,12 @@
     "id": "value-learning",
     "type": "value",
     "title": "Always learning",
-    "description": "I look for ways to gain more experience and knowledge, and I'm comfortable teaching myself new tools and skills.",
-    "draft": true
+    "description": "I'm constantly looking for ways to gain more experience and knowledge. I'm fueled by a passion for learning, and I thrive on teaching myself new tools and skills."
   },
   {
     "id": "value-independence",
     "type": "value",
     "title": "Self-discipline and independence",
-    "description": "Years of online coursework and remote project work taught me to manage my own time and finish what I start.",
-    "draft": true
+    "description": "Years of online coursework and remote project work taught me to manage my own time and stay disciplined about the commitments I make."
   }
 ]

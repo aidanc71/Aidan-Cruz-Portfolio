@@ -42,7 +42,8 @@ export function createGoals(data) {
                                     "div",
                                     { class: "card-body" },
                                     h("h4", {}, goal.title),
-                                    h("p", { class: "details" }, goal.description),
+                                    // one paragraph, or a list of paragraphs
+                                    [goal.description].flat().map((text) => h("p", { class: "details" }, text)),
                                     goal.projects?.length ? h("div", { class: "card-actions" }, linkButton("See related projects", `#projects?ids=${goal.projects.join(",")}`)) : null,
                                 ),
                             ),
