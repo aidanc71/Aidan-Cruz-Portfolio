@@ -6,7 +6,7 @@
     "credentialName": "Computer Information Systems (Microcomputer Specialist)",
     "start": "2025-08",
     "end": "2026-12",
-    "endIsExpected": true,
+    "endIsExpected": false,
     "honors": "4.0 GPA, honors",
     "location": "Elgin, IL",
     "transcript": "docs/transcripts/ecc-unofficial-transcript-redacted.pdf",

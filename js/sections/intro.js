@@ -53,8 +53,10 @@ export function createAbout(data) {
     }
     const earned = certifications.filter((c) => c.status === "earned").length;
     const inProgress = certifications.filter((c) => c.status === "in-progress").length;
+    const planned = certifications.filter((c) => c.status === "planned").length;
     if (earned || inProgress) {
-        stats.push({ value: `${earned} earned`, label: `certifications, plus ${inProgress} in progress` });
+        const upcoming = [inProgress && `${inProgress} in progress`, planned && `${planned} planned`].filter(Boolean).join(", ");
+        stats.push({ value: `${earned} earned`, label: `certifications${upcoming ? `, plus ${upcoming}` : ""}` });
     }
     if (projects.length) {
         stats.push({ value: String(projects.length), label: "featured projects" });
