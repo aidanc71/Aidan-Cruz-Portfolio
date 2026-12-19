@@ -91,5 +91,6 @@ To look at the original version at any time: `git checkout archive/v1-original`
 - `notes` fields (e.g. in `education.json`) are private reminders and are not shown on the site.
 - Set `"hidden": true` on a project in `projects.json` to keep it off the site without deleting it.
 - Entries with `"draft": true` (see `goals.json`) are placeholder text to review.
+- Set `"openToWork": false` in `data/site.json` to hide the "Open to work" label.
 - Set `"showEmptySections": true` in `data/site.json` to show placeholders for sections with no data yet.
 - Transcripts in `docs/transcripts/` are redacted image-only copies. Do not add originals.

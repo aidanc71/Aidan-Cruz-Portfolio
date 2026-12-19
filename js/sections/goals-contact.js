@@ -57,23 +57,54 @@ export function createGoals(data) {
 
 export function createContact(data) {
     const { contact, resume } = data.site;
-    const shell = sectionShell({ id: "contact", eyebrow: "Interested?", title: "Get in touch" });
+    const shell = sectionShell({
+        id: "contact",
+        eyebrow: "Get in touch",
+        title: "Contact me",
+        lede: "I'm looking for help desk, IT support, and software development roles. I'd love to hear from you.",
+    });
+
+    // Each method is one large tile: what it is, then the address itself.
+    const tile = (label, text, href, external = false) =>
+        h(
+            "a",
+            { class: "contact-tile", href, target: external ? "_blank" : null, rel: external ? "noopener noreferrer" : null },
+            h("span", { class: "contact-label" }, label),
+            h("span", { class: "contact-value" }, text),
+        );
+    const shortUrl = (url) => url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
+
     shell.container.append(
         h(
             "div",
-            { class: "contact-card" },
-            h("p", {}, "I'm looking for help desk, IT support, and software development roles. I'd love to hear from you."),
-            h(
-                "div",
-                { class: "button-row" },
-                h("a", { class: "btn", href: `mailto:${contact.email}` }, contact.email),
-                h("a", { class: "btn btn-secondary", href: `tel:${contact.phone}` }, contact.phoneDisplay),
-                h("a", { class: "btn btn-secondary", href: contact.linkedin, target: "_blank", rel: "noopener noreferrer" }, "LinkedIn"),
-                h("a", { class: "btn btn-secondary", href: contact.github, target: "_blank", rel: "noopener noreferrer" }, "GitHub"),
-                h("a", { class: "btn btn-secondary", href: resume.onePage, target: "_blank", rel: "noopener" }, "Resume (1 page)"),
-                h("a", { class: "btn btn-secondary", href: resume.full, target: "_blank", rel: "noopener" }, "Resume (full)"),
-            ),
+            { class: "contact-grid" },
+            tile("Email", contact.email, `mailto:${contact.email}`),
+            tile("Phone", contact.phoneDisplay, `tel:${contact.phone}`),
+            tile("LinkedIn", shortUrl(contact.linkedin), contact.linkedin, true),
+            tile("GitHub", shortUrl(contact.github), contact.github, true),
+        ),
+        h(
+            "div",
+            { class: "button-row" },
+            copyButton(contact.email),
+            h("a", { class: "btn btn-secondary", href: resume.onePage, target: "_blank", rel: "noopener" }, "Resume (1 page)"),
+            h("a", { class: "btn btn-secondary", href: resume.full, target: "_blank", rel: "noopener" }, "Resume (full)"),
         ),
     );
     return { id: "contact", nav: "Contact", element: shell.section };
+}
+
+// For visitors whose computer has no mail app set up, where email links do nothing.
+function copyButton(email) {
+    const button = h("button", { type: "button", class: "btn", "aria-live": "polite", onclick: copy }, "Copy email address");
+    async function copy() {
+        try {
+            await navigator.clipboard.writeText(email);
+            button.textContent = "Copied!";
+        } catch {
+            button.textContent = email; // copying was blocked: show the address instead
+        }
+        setTimeout(() => { button.textContent = "Copy email address"; }, 2000);
+    }
+    return button;
 }

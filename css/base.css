@@ -171,6 +171,17 @@ section:nth-of-type(even) { background: color-mix(in srgb, var(--surface) 45%, v
     background: var(--accent);
     animation: cursor-blink 1s steps(1) infinite;
 }
+/* "Open to work" label, turned on or off with "openToWork" in data/site.json */
+.open-to-work {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    margin: 0;
+    padding: 0.2rem 0.8rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--surface);
+    font-size: 0.85rem; font-weight: 600;
+}
+.open-to-work::before { content: ""; width: 0.55rem; height: 0.55rem; border-radius: 50%; background: var(--accent); }
 @keyframes cursor-blink { 50% { opacity: 0; } }
 .hero-photo { border-radius: 50%; aspect-ratio: 1; object-fit: cover; border: 4px solid var(--border); }
 

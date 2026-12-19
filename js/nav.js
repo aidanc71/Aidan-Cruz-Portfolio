@@ -33,15 +33,17 @@ export function buildNav(header, name, sections) {
         ),
     );
 
-    // Highlight the link for the section currently on screen.
-    const observer = new IntersectionObserver(
-        (entries) => {
-            for (const entry of entries) {
-                if (!entry.isIntersecting) continue;
-                links.forEach((a) => a.setAttribute("aria-current", String(a.dataset.section === entry.target.id)));
-            }
-        },
-        { rootMargin: "-40% 0px -55% 0px" },
-    );
-    sections.filter((s) => s.nav).forEach((s) => observer.observe(s.element));
+    // Highlight the link for the section currently on screen: the last one whose top
+    // has passed a line 40% of the way down the window. At the very bottom of the page
+    // the last section always wins, since a short one may never reach that line.
+    const tracked = sections.filter((s) => s.nav);
+    function highlight() {
+        const line = window.innerHeight * 0.4;
+        const atBottom = window.scrollY > 0 && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+        const current = atBottom ? tracked.at(-1) : tracked.findLast((s) => s.element.getBoundingClientRect().top <= line);
+        links.forEach((a) => a.setAttribute("aria-current", String(a.dataset.section === current?.id)));
+    }
+    window.addEventListener("scroll", highlight, { passive: true });
+    window.addEventListener("resize", highlight);
+    highlight();
 }

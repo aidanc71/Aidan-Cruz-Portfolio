@@ -20,6 +20,7 @@ export function createHero(data) {
                 h("h1", {}, site.name),
                 h("p", { class: "headline" }, site.headline),
                 typingLine("Aspiring", site.aspiringRoles),
+                site.openToWork ? h("p", { class: "open-to-work" }, "Open to work") : null,
                 h(
                     "div",
                     { class: "button-row" },
