@@ -3,9 +3,8 @@
 Personal portfolio for tech roles (help desk, IT support, software development).
 Live site: https://aidancruz.netlify.app
 
-> **Status:** the `redesign` branch is a work in progress. `main` is the site as
-> currently deployed. The original version is also kept on the
-> `archive/v1-original` branch.
+> `main` is the live site. New changes are tried out on the `redesign` branch
+> first. The original hand-coded version is kept on the `archive/v1-original` branch.
 
 ## How this is built
 
