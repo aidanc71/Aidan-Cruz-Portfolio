@@ -4,10 +4,10 @@
 import { h } from "./dom.js";
 
 // Speeds in milliseconds. Raise a number to slow that part down.
-const TYPE_SPEED = 70; // per letter
-const ERASE_SPEED = 35; // per letter
-const HOLD_TIME = 1800; // how long a finished role stays on screen
-const GAP_TIME = 350; // pause before the next role starts
+const TYPE_SPEED = 77; // per letter
+const ERASE_SPEED = 42; // per letter
+const HOLD_TIME = 1500; // how long a finished role stays on screen
+const GAP_TIME = 220; // pause before the next role starts
 
 export function typingLine(prefix, roles) {
     const word = h("span", {}, roles[0]);
