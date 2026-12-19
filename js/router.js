@@ -10,8 +10,10 @@ export function parseHash() {
     return { section, params: new URLSearchParams(query) };
 }
 
-export function registerSection(id, applyParams) {
-    handlers.set(id, applyParams);
+// `target` is the line just above the results: links with filters land there
+// instead of at the top of the section.
+export function registerSection(id, applyParams, target = null) {
+    handlers.set(id, { applyParams, target });
 }
 
 // Called by a section when the visitor changes a filter, so the address bar
@@ -25,11 +27,18 @@ function go() {
     const { section, params } = parseHash();
     if (!section) return;
     const hasFilters = [...params.keys()].length > 0;
-    if (hasFilters) handlers.get(section)?.(params);
-    document.getElementById(section)?.scrollIntoView();
+    const handler = hasFilters ? handlers.get(section) : null;
+    handler?.applyParams(params);
+    (handler?.target ?? document.getElementById(section))?.scrollIntoView();
 }
 
 export function startRouter() {
     window.addEventListener("hashchange", go);
+    // Clicking a link to the address we're already on doesn't fire "hashchange",
+    // so handle it here. Otherwise the link would do nothing the second time.
+    document.addEventListener("click", (event) => {
+        const link = event.target.closest?.('a[href^="#"]');
+        if (link && link.getAttribute("href") === location.hash) go();
+    });
     go(); // also handle the address the page was opened with
 }

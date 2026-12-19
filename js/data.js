@@ -26,6 +26,14 @@ export async function loadData() {
         project.rank = position === -1 ? order.length + 1 : position + 1;
     }
 
+    // A course and a certification can be linked from either file. Copy the links onto
+    // the courses so filtering classes by certification always works.
+    for (const cert of data.certifications) {
+        for (const course of data.courses) {
+            if (cert.courses.includes(course.id) && !course.certs.includes(cert.id)) course.certs.push(cert.id);
+        }
+    }
+
     // data.byId.projects.get("jumpy-guy") -> that project
     data.byId = {};
     for (const [name, rows] of Object.entries(data)) {

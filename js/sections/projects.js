@@ -137,6 +137,6 @@ export function create(data) {
         panel.setFromParams(params);
         draw();
     }
-    registerSection("projects", applyParams);
+    registerSection("projects", applyParams, panel.statusEl);
     return { id: "projects", nav: "Projects", element: shell.section };
 }

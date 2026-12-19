@@ -78,6 +78,7 @@ export function createFilterPanel({
 
     const clearButton = h("button", { type: "button", class: "btn-link", onclick: () => reset() }, "Clear filters");
     const countEl = h("span", { "aria-live": "polite" });
+    const statusEl = h("p", { class: "filter-status" }, countEl, clearButton); // filtered links land here
     const noticeEl = h("div", { class: "notice", hidden: true });
 
     const element = h(
@@ -98,7 +99,7 @@ export function createFilterPanel({
         ),
         facetEls.length ? h("div", { class: "facets" }, facetEls) : null,
         noticeEl,
-        h("p", { class: "filter-status" }, countEl, clearButton),
+        statusEl,
     );
 
     // ----- behavior -----
@@ -176,11 +177,13 @@ export function createFilterPanel({
     }
 
     function setCounts(shown, total) {
-        countEl.textContent = `Showing ${shown} of ${total} ${noun}`;
+        // Name the active filters, e.g. "Showing 2 of 52 classes: Unity"
+        const active = facets.flatMap((facet) => facet.options.filter((o) => state.selected[facet.key].has(o.value)).map((o) => o.label));
+        countEl.textContent = `Showing ${shown} of ${total} ${noun}${active.length ? `: ${active.join(", ")}` : ""}`;
     }
 
     sync();
-    return { element, state, setFromParams, toParams, setCounts, reset };
+    return { element, statusEl, state, setFromParams, toParams, setCounts, reset };
 }
 
 // ----- helpers sections use to apply the panel's state -----

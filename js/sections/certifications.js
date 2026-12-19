@@ -10,6 +10,19 @@ import { registerSection, updateHash } from "../router.js";
 
 const STATUS_LABELS = { earned: "Earned", "in-progress": "In progress", planned: "Planned" };
 
+const STATUS_EXPLANATION =
+    "Earned certifications come first. Some certifications expire, so the ones closest to expiring are listed later. Planned ones are at the end.";
+
+// Default order: earned, then in progress, then planned. Within each, certifications
+// that never expire come first and the one expiring soonest comes last.
+const STATUS_ORDER = ["earned", "in-progress", "planned"];
+function byStatus(a, b) {
+    const expiry = (c) => (c.expires ? dateValue(c.expires) : Infinity);
+    const difference = STATUS_ORDER.indexOf(a.status) - STATUS_ORDER.indexOf(b.status);
+    if (difference || expiry(a) === expiry(b)) return difference;
+    return expiry(b) - expiry(a);
+}
+
 function facetFrom(key, label, items, getValues, labels = {}) {
     const values = [...new Set(items.flatMap(getValues).filter(Boolean))];
     if (!values.length) return null;
@@ -47,7 +60,7 @@ export function create(data) {
     };
 
     const sorts = [
-        { id: "status", label: "Status (earned first)", compare: byNumber((c) => (c.status === "earned" ? 2 : c.status === "in-progress" ? 1 : 0)) },
+        { id: "status", label: "Status", compare: byStatus },
         { id: "earned", label: "Date earned (newest)", compare: byNumber((c) => dateValue(c.earned)) },
         { id: "name", label: "Name (A to Z)", compare: byText((c) => c.name) },
         { id: "provider", label: "Provider (A to Z)", compare: byText((c) => c.provider) },
@@ -59,6 +72,7 @@ export function create(data) {
         sorts,
         defaultSort: "status",
         searchLabel: "Search certifications",
+        sortHelp: STATUS_EXPLANATION,
         noun: "certifications",
         onChange: () => {
             draw();
@@ -108,6 +122,6 @@ export function create(data) {
     registerSection("certifications", (params) => {
         panel.setFromParams(params);
         draw();
-    });
+    }, panel.statusEl);
     return { id: "certifications", nav: "Certifications", element: shell.section };
 }

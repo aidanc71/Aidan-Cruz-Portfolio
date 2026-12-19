@@ -7,7 +7,7 @@
     "description": null,
     "status": "earned",
     "earned": null,
-    "expires": null,
+    "expires": "2030-12-09",
     "links": { "credential": null, "coursework": null },
     "courses": [],
     "activeFor": [],

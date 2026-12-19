@@ -144,6 +144,6 @@ export function create(data) {
         if (!requested && [...params.keys()].some((key) => key !== "sort")) preset = "everything";
         panel.setFromParams(params);
         draw();
-    });
+    }, panel.statusEl);
     return { id: "timeline", nav: "Timeline", element: shell.section };
 }

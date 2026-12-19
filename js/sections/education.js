@@ -211,6 +211,7 @@ export function create(data) {
         draw();
         return {
             element: details,
+            target: panel.statusEl,
             apply(params) {
                 panel.setFromParams(params);
                 draw();
@@ -219,6 +220,6 @@ export function create(data) {
         };
     }
 
-    registerSection("education", (params) => explorer?.apply(params));
+    registerSection("education", (params) => explorer?.apply(params), explorer?.target);
     return { id: "education", nav: "Education", element: shell.section };
 }
