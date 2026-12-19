@@ -1,7 +1,7 @@
 // The top of the page: hero, about me (with live stats), and skills.
 
 import { h } from "../dom.js";
-import { formatDate, formatDuration, totalMonths } from "../dates.js";
+import { formatTerm, formatYears, totalMonths } from "../dates.js";
 import { sectionShell } from "../section.js";
 import { groupKeyOf } from "../tags.js";
 import { typingLine } from "../typing.js";
@@ -36,19 +36,19 @@ export function createHero(data) {
 }
 
 export function createAbout(data) {
-    const { site, experience, certifications, projects, education } = data;
+    const { site, experience, certifications, education } = data;
     const shell = sectionShell({ id: "about", eyebrow: "Discover more", title: "About me" });
 
     // Stats are calculated from the data files, so they never go out of date.
     const stats = [];
     if (experience.length) {
-        stats.push({ value: formatDuration(totalMonths(experience)), label: "of work experience, in customer service" });
+        stats.push({ value: formatYears(totalMonths(experience)), label: "of work experience, in customer service" });
     }
     const degree = education.find((e) => e.endIsExpected) ?? education[0];
     if (degree) {
         stats.push({
-            value: formatDate(degree.end),
-            label: [degree.endIsExpected ? "expected graduation" : "graduated", degree.honors, degree.school].filter(Boolean).join(" · "),
+            value: formatTerm(degree.end),
+            label: [`${degree.endIsExpected ? "expected graduation" : "graduated"} from ${degree.school}`, degree.honors].filter(Boolean).join(" · "),
         });
     }
     const earned = certifications.filter((c) => c.status === "earned").length;
@@ -57,9 +57,6 @@ export function createAbout(data) {
     if (earned || inProgress) {
         const upcoming = [inProgress && `${inProgress} in progress`, planned && `${planned} planned`].filter(Boolean).join(", ");
         stats.push({ value: `${earned} earned`, label: `certifications${upcoming ? `, plus ${upcoming}` : ""}` });
-    }
-    if (projects.length) {
-        stats.push({ value: String(projects.length), label: "featured projects" });
     }
 
     shell.container.append(

@@ -67,6 +67,18 @@ export function totalMonths(ranges) {
     return covered.size;
 }
 
+// 22 months -> "1.8 years"
+export function formatYears(months) {
+    const years = (months / 12).toFixed(1).replace(".0", "");
+    return `${years} ${years === "1" ? "year" : "years"}`;
+}
+
+// "2026-12" -> "Fall 2026" (school terms: spring is Jan-May, summer Jun-Jul, fall Aug-Dec)
+export function formatTerm(date) {
+    const [year, month = 12] = date.split("-").map(Number);
+    return `${month >= 8 ? "Fall" : month >= 6 ? "Summer" : "Spring"} ${year}`;
+}
+
 export function formatDuration(months) {
     const years = Math.floor(months / 12);
     const rest = months % 12;

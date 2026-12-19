@@ -179,6 +179,7 @@ button.chip[aria-pressed="true"] { background: var(--accent); border-color: var(
 @media (max-width: 48rem) { .about-grid { grid-template-columns: 1fr; } .about-photo { max-width: 16rem; } }
 
 .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+@media (max-width: 40rem) { .stats { grid-template-columns: 1fr; } }
 .stat { padding: 1rem; background: var(--surface); border: 1px solid var(--border); border-radius: 1rem; }
 .stat .value { font-size: 1.6rem; font-weight: 700; color: var(--accent); line-height: 1.2; }
 .stat .label { color: var(--muted); font-size: 0.85rem; }
