@@ -1,7 +1,13 @@
 {
   "name": "Aidan Cruz",
-  "headline": "IT Support & Network Specialist",
-  "tagline": "Honors student seeking help desk, IT support, and software development roles.",
+  "headline": "Computer Network and User Support Specialist",
+  "aspiringRoles": [
+    "IT Support Specialist",
+    "Help Desk Technician",
+    "Network Technician",
+    "Cybersecurity Analyst",
+    "Software Developer"
+  ],
   "location": "South Elgin, IL",
   "photo": "assets/aidan-profile-pic.webp",
   "aboutPhoto": "assets/about-pic.webp",

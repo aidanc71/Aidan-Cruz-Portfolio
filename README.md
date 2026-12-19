@@ -22,6 +22,7 @@ css/                    theme.css (colors), base.css (layout), components.css
 js/main.js              entry point: loads data, builds sections, starts router
 js/sections/            one file per page section (projects, education, timeline, ...)
 js/filters.js           the reusable search / filter / sort panel
+js/typing.js            the animated "Aspiring ..." line at the top
 js/router.js            links like #projects?tools=csharp&sort=pride
 js/timeline-events.js   turns all the data into timeline events
 data/                   all portfolio content as JSON (see below)
@@ -69,6 +70,11 @@ proudest first:
 
 Move the ids around to re-rank. Each id matches a project's `id` in
 `data/projects.json`; projects left out of the list are shown last.
+
+### Changing the animated "Aspiring ..." text
+
+Edit the `aspiringRoles` list in `data/site.json`. The typing speed is set at the
+top of `js/typing.js`.
 
 ## Previewing changes safely
 

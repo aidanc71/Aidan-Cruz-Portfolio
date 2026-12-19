@@ -4,6 +4,7 @@ import { h } from "../dom.js";
 import { formatDate, formatDuration, totalMonths } from "../dates.js";
 import { sectionShell } from "../section.js";
 import { groupKeyOf } from "../tags.js";
+import { typingLine } from "../typing.js";
 
 export function createHero(data) {
     const { site } = data;
@@ -18,7 +19,7 @@ export function createHero(data) {
                 {},
                 h("h1", {}, site.name),
                 h("p", { class: "headline" }, site.headline),
-                h("p", { class: "tagline" }, site.tagline),
+                typingLine("Aspiring", site.aspiringRoles),
                 h(
                     "div",
                     { class: "button-row" },
